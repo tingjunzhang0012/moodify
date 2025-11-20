@@ -1,0 +1,5 @@
+{
+  "name": "Moodify - AI Music Generator",
+  "description": "Generate music based on your mood using Gemini for prompt engineering and Suno API integration.",
+  "requestFramePermissions": []
+}
